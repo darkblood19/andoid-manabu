@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.AventuraKids" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">@color/ak_purple</item>
+        <item name="colorPrimaryDark">@color/ak_purple</item>
+        <item name="colorAccent">@color/ak_purple</item>
+        <item name="android:windowBackground">@color/ak_lilac</item>
+        <item name="android:statusBarColor">@color/ak_purple</item>
+        <item name="android:navigationBarColor">@color/ak_lilac</item>
+    </style>
+</resources>

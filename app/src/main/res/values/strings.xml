@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Aventura Kids</string>
+    <string name="error_title">Sin conexión 📡</string>
+    <string name="error_message">No pudimos abrir Aventura Kids. Revisa tu internet e inténtalo de nuevo.</string>
+    <string name="retry">Reintentar</string>
+</resources>
